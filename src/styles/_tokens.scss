@@ -1,0 +1,19 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/type' as *;
+@use '@carbon/react/scss/colors' as *;
+@use '@carbon/react/scss/theme' as *;
+
+.page-content {
+  padding-top: $spacing-09;
+  padding-bottom: $spacing-07;
+  min-height: calc(100vh - 3rem);
+}
+
+.page-header {
+  margin-bottom: $spacing-06;
+}
+
+// Single deliberate deviation: missing skills need visual de-emphasis
+.tag--skill-missing {
+  opacity: 0.55;
+}
